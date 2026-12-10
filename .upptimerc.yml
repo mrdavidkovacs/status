@@ -43,6 +43,11 @@ sites:
   - name: Actual Budget
     url: https://budget.$DOMAIN
     icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/actual-budget.svg
+  # Dead man's switch of the homelab alerting (mrdavidkovacs/infra, stacks/logging):
+  # 200 while Prometheus' always-firing Watchdog alert reaches Alertmanager, 503 when
+  # Prometheus, its rules or the path to Alertmanager are down. Mail delivery is not covered.
+  - name: Alerting (Watchdog)
+    url: https://watchdog.$DOMAIN
 
 assignees: # Users to assign downtime issues (optional)
   - mrdavidkovacs
