@@ -48,6 +48,7 @@ sites:
   # Prometheus, its rules or the path to Alertmanager are down. Mail delivery is not covered.
   - name: Alerting (Watchdog)
     url: https://watchdog.$DOMAIN
+    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/prometheus.svg
 
 assignees: # Users to assign downtime issues (optional)
   - mrdavidkovacs
