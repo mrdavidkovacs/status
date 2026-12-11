@@ -3,18 +3,12 @@ owner: mrdavidkovacs # Your GitHub organization or username, where this reposito
 repo: status # The name of this repository
 
 sites:
-  - name: Asgard
-    url: https://asgard.$DOMAIN
-    icon: https://www.synology.com/img/company/branding/synology_logo_variations2-4.jpg
   - name: Jarvis
     url: https://jarvis.$DOMAIN
     icon: https://www.home-assistant.io/images/home-assistant-logo.svg
   - name: Bitwarden
     url: https://pass.$DOMAIN
     icon: https://cdn.icon-icons.com/icons2/2108/PNG/512/bitwarden_icon_130977.png
-  - name: Docker-Dashboard
-    url: $DOCKER_DASHBOARD_URL
-    icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dockhand.webp
   - name: Immich
     url: https://immich.$DOMAIN
     icon: https://github.com/immich-app/immich/blob/main/design/immich-logo-stacked-light.svg
@@ -31,9 +25,6 @@ sites:
     url: https://kovacs-fss5.quickconnect.to/
     icon: https://www.synology.com/img/company/branding/synology_logo_variations2-4.jpg
     __dangerous__body_down: "Cannot connect to"
-  - name: ABB Restore
-    url: https://backup.$DOMAIN
-    icon: https://www.synology.com/img/company/branding/synology_logo_variations2-4.jpg
   - name: Authentik
     url: https://autho.$DOMAIN
     icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/authentik.svg
