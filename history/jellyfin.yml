@@ -1,7 +1,7 @@
 url: https://media.$DOMAIN
-status: down
-code: 502
-responseTime: 1122
-lastUpdated: 2027-01-01T10:19:08.875Z
+status: up
+code: 200
+responseTime: 910
+lastUpdated: 2027-01-01T23:55:51.337Z
 startTime: 2026-09-18T19:37:50.587Z
 generator: Upptime <https://github.com/upptime/upptime>
